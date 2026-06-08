@@ -1,0 +1,6 @@
+Brak Content-Type: application/json w POST
+
+Jeśli nie dodasz tego nagłówka serwer nie wie, że wysyłasz JSON
+
+res.ok sprawdza czy odpowiedź HTTP jest udana (status 200–299)
+ 404 oznacza:„nie znaleziono zasobu”
